@@ -1,3 +1,5 @@
+> Maintained in [chirag127/greasyfork-plus-userscript](https://github.com/chirag127/greasyfork-plus-userscript). [Install](https://raw.githubusercontent.com/chirag127/greasyfork-plus-userscript/main/greasyfork-plus.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+
 # ⚡ GreasyFork Plus
 
 A faster, clearer **[GreasyFork](https://greasyfork.org)** — one userscript that replaces the pile of overlapping "GreasyFork enhancer" scripts with a single, small, read-only tool.
@@ -10,7 +12,7 @@ First read the shared **[userscript install guide](https://github.com/chirag127/
 
 Then click:
 
-**[Install greasyfork-plus.user.js](https://github.com/chirag127/greasyfork-plus-userscript/raw/main/greasyfork-plus.user.js)**
+**[Install greasyfork-plus.user.js](https://raw.githubusercontent.com/chirag127/greasyfork-plus-userscript/main/greasyfork-plus.user.js)**
 
 ## What it does
 
@@ -43,17 +45,3 @@ Enhancer scripts commonly overlap (filtering, sorting, install tracking, code to
 ## License
 
 [MIT](LICENSE) © 2026 chirag127
-
-<!-- docs-single-source -->
-## 📚 Documentation
-
-Documentation for this repository lives in the umbrella workspace, in exactly **one** place:
-
-| What | Where |
-|------|-------|
-| This script's note | [`docs/okf/scripts/greasyfork-plus-userscript.md`](../../../../../docs/okf/scripts/greasyfork-plus-userscript.md) |
-| All notes, catalogued | [`docs/okf/index.md`](../../../../../docs/okf/index.md) |
-| Shared knowledge | [`docs/okf/concepts/`](../../../../../docs/okf/concepts/) |
-
-It is **not** copied into this repository. Nothing in this workspace is duplicated: one
-document, one file. Verify with `node c:\ws\scripts\check-okf.mjs`.

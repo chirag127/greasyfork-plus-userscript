@@ -10,9 +10,9 @@
 // @match        https://greasyfork.org.cn/*
 // @icon         https://greasyfork.org/assets/blacklogo16-bc64cfd6ab18d21d970b1df8c4d2aa442d8ba0dcdb38475f3d3b7ccef23b3f93.png
 // @homepageURL  https://github.com/chirag127/greasyfork-plus-userscript
-// @supportURL   https://github.com/chirag127/greasyfork-plus-userscript/issues
-// @downloadURL  https://github.com/chirag127/greasyfork-plus-userscript/raw/main/greasyfork-plus.user.js
-// @updateURL    https://github.com/chirag127/greasyfork-plus-userscript/raw/main/greasyfork-plus.user.js
+// @supportURL  https://github.com/chirag127/greasyfork-plus-userscript/issues
+// @downloadURL  https://raw.githubusercontent.com/chirag127/greasyfork-plus-userscript/main/greasyfork-plus.user.js
+// @updateURL  https://raw.githubusercontent.com/chirag127/greasyfork-plus-userscript/main/greasyfork-plus.user.js
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_deleteValue
