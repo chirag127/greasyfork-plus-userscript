@@ -2,6 +2,10 @@
 type: Reference
 description: Local commands for greasyfork-plus and their healthy output.
 tags: [userscript, commands, test]
+sources:
+  - greasyfork-plus.user.js
+  - AGENTS.md
+trust: verified-from-code
 generated: {by: claude-code, at: 2026-12-07}
 ---
 

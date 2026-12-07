@@ -16,15 +16,15 @@ Then click:
 
 ## What it does
 
-**On a script page**
+**On a script page** (the toolbar appears only where a `<pre>` code block exists, in practice the `/code` view; locale prefixes must be lowercase, so `/zh-CN/`, `/pt-BR/` pages are skipped)
 - **Copy source** — whole script to the clipboard, with a line count
 - **Download .user.js** — saves it locally
 - **Diff** — compare the current version against another version you paste in
 - **Find / go to line** — jump straight to a line
-- Tracks which scripts you've opened
+- Tracks which scripts you've opened (only on pages with a code block, in practice the `/code` view)
 
 **On listing & search pages**
-- **Instant filter** by name or author
+- **Instant filter** on the whole row text (name, author, description, stats)
 - **Sort** by name, installs or rating
 - **"visited"** badge on scripts you've already opened (stored locally)
 - Live "n of m" result count
@@ -61,7 +61,14 @@ No output and exit code 0 means the syntax is valid. It does not test live-site 
 There are no settings. Data is kept in userscript-manager storage:
 
 - `gfp_seen`: visit history, keyed by script id, capped at 4000 entries.
-- `gfp_last_src`: the last source used as the diff base.
+- `gfp_last_src`: the source of the last script code page you opened (overwritten on each toolbar load and each diff). Copy source does not write it.
+
+## Known limitations
+
+- A blank diff on the same page compares the source with itself and shows +0 / -0, because the page load already saved the current source as `gfp_last_src`.
+- Diffs with more than 4e6 line pairs (`n*m`) are not computed and show +0 / -0 with "(no added lines)", so a large script looks unchanged.
+- Listing rows added after the first run (pagination without reload) get no visited badge and are not filtered or sorted.
+- The metadata `@description` mentions an inline code viewer, library/stat links and a dark UI; none of these exist (the UI is light).
 
 ## Project layout
 
